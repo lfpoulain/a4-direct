@@ -1,0 +1,31 @@
+A4 DIRECT  ·  FICHERO 6181  ·  WINDOWS x64
+
+Après installation, ouvrez A4 Direct dans le menu Démarrer. Pour la
+version portable, décompressez l’archive et ouvrez A4 Direct.exe.
+Ce logiciel indépendant fonctionne avec le modèle thermique A4 200 DPI
+vendu chez Action sous la référence 3216789.
+
+1. Allumez la Fichero, activez le Bluetooth du PC et libérez la connexion
+   sur les autres appareils. Cliquez sur « Rechercher en Bluetooth ».
+2. « Lire l’état » vérifie la connexion sans utiliser de papier.
+   « Bande de test » imprime une bande de 31 mm après confirmation.
+3. Déposez un PDF ou une image. Réglez le mode Feuilles ou Rouleau,
+   chargez le papier puis cliquez sur « Imprimer ».
+
+IMPRIMER AVEC CTRL+P DEPUIS UNE AUTRE APPLICATION
+
+Dans A4 Direct, ouvrez « Imprimante Windows » puis « Ajouter l’imprimante ».
+L’ajout de la file demande les droits administrateur du même compte Windows.
+
+Gardez A4 Direct ouvert. Dans Word ou votre navigateur, faites Ctrl+P,
+choisissez « A4 Direct (Bluetooth) » et vérifiez le format A4. Confirmez
+l’envoi dans A4 Direct. Attendez la réception avant le document suivant.
+
+Pour supprimer le second clic, fermez le document dans l’aperçu puis
+choisissez « Imprimante Windows » et « Activer pour cette session ».
+Les nouveaux travaux reçus au repos partent alors directement en Bluetooth.
+
+Retirez la file dans ce même menu avant de désinstaller A4 Direct.
+Si deux documents arrivent en même temps ou si A4 Direct est fermé,
+un PDF en attente peut être remplacé. Vérifiez le papier avant de
+relancer une impression interrompue.

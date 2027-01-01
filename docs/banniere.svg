@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="titre">
+  <title id="titre">A4 Direct · Impression Bluetooth sur Fichero 6181 pour Windows</title>
+  <defs>
+    <linearGradient id="fond" x2="1" y2=".2">
+      <stop stop-color="#102448"/><stop offset="1" stop-color="#234eba"/>
+    </linearGradient>
+    <linearGradient id="corps" x2="0" y2="1">
+      <stop stop-color="#f9fcff"/><stop offset="1" stop-color="#c1d6fd"/>
+    </linearGradient>
+    <clipPath id="cadre"><rect width="1200" height="340" rx="26"/></clipPath>
+    <pattern id="points" width="21" height="21" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#c6defe" opacity=".28"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#cadre)">
+    <rect width="1200" height="340" fill="url(#fond)"/>
+    <circle cx="925" cy="188" r="299" fill="url(#points)"/>
+    <g fill="none" stroke="#92bbff" stroke-width="1.5" opacity=".22">
+      <circle cx="915" cy="180" r="202"/><circle cx="915" cy="180" r="258"/>
+    </g>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <g transform="translate(68 51) scale(.8)">
+        <rect x="1" y="1" width="62" height="62" rx="16" fill="#3569ef"/>
+        <path d="M22 10h17l10 10v27H22Z" fill="white"/>
+        <path d="M39 10v11h10" fill="#a5ceff"/>
+        <path d="M15 19v34h25" fill="none" stroke="#a5ceff" stroke-width="4" stroke-linecap="round"/>
+        <path d="M29 30h13m-13 7h8" stroke="#2859da" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+      <text x="138" y="84" font-size="18" letter-spacing="3.2" fill="#bcd4ff" font-weight="600">WINDOWS  x64</text>
+      <text x="63" y="205" font-size="108" letter-spacing="-5.5" font-weight="700" fill="#fff">A4 Direct</text>
+      <text x="71" y="265" font-size="29" fill="#dfebff">La Fichero 6181 en Bluetooth</text>
+    </g>
+    <g transform="translate(887 161) rotate(-8)">
+      <rect x="-198" y="-25" width="410" height="125" rx="27" fill="#061536" opacity=".33"/>
+      <rect x="-204" y="-51" width="408" height="130" rx="24" fill="#99b7ef"/>
+      <rect x="-204" y="-51" width="408" height="109" rx="24" fill="url(#corps)"/>
+      <path d="M-204 5h408" stroke="#99b7ef" stroke-width="2"/>
+      <rect x="-162" y="-34" width="324" height="12" rx="5" fill="#37578e"/>
+      <path d="M-136-28v-108H98l38 35v73z" fill="#f3f8ff"/>
+      <path d="M98-136v36h38" fill="#b2cefc"/>
+      <path d="M-106-105h109M-106-83H63M-106-62H27" stroke="#618bef" stroke-width="9" stroke-linecap="round"/>
+      <rect x="-161" y="21" width="322" height="19" rx="7" fill="#254579"/>
+      <path d="M-136 31h272v71q0 26-9 40h-272q9-14 9-40z" fill="#fff"/>
+      <path d="M-103 61H82M-103 81H44M-103 101H6" fill="none" stroke-linecap="round" stroke="#91b5fb" stroke-width="9"/>
+      <path d="M40 104l12 12 30-30" stroke-width="8" stroke="#255ce1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="-181" cy="28" r="6" fill="#119980"/>
+      <rect x="173" y="18" width="12" height="21" rx="6" fill="#87a6db"/>
+    </g>
+    <g transform="translate(1091 76)">
+      <circle r="39" fill="#336cfa" stroke="#82baff" stroke-width="1.5"/>
+      <path d="M-11-12 11 11 0 21V-21L11-11-11 12" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
